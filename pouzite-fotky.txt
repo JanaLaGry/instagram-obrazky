@@ -1,0 +1,16 @@
+# Seznam zdrojových fotek a videí ze složky „C:\Obrázky a videa z kurzů - pro FB a IG“, které už byly použité v příspěvcích.
+# Formát: soubor | datum příspěvku | výstup v repozitáři
+# Pozn.: u příspěvků z 30. 11.–6. 12. 2026 se přesné zdrojové soubory nezaznamenaly – použité motivy: vlčí máky; karusel 3. 12. (barevný pejsek, kočka s modrýma očima, žluté pole se stromem, kopretiny, moře při západu slunce); dárkový šek 5. 12. (zimní chaloupka); reel 6. 12. (krajina u vody, klaun, anděl, šedá kočka).
+IMG_20260820_143920.jpg | 2026-12-08 | 2026-12/08-zimni-kostelik.jpg
+IMG_20260112_115722.jpg | 2026-12-10 | 2026-12/10-karusel-2.jpg (slon)
+IMG_20260112_123518.jpg | 2026-12-10 | 2026-12/10-karusel-3.jpg (tulipány)
+IMG_20260315_133007.jpg | 2026-12-10 | 2026-12/10-karusel-4.jpg (slunečnice)
+IMG_20261004_130330.jpg | 2026-12-10 | 2026-12/10-karusel-5.jpg (jaguár)
+IMG_20260425_144934.jpg | 2026-12-10 | 2026-12/10-karusel-6.jpg (domeček se stromem)
+VID_20260411_143605.mp4 | 2026-12-11 | 2026-12/11-reel-jeden-den-na-kurzu.mp4 (rozkvetlé větvičky)
+VID_20260221_122422.mp4 | 2026-12-11 | 2026-12/11-reel-jeden-den-na-kurzu.mp4 (dáma v klobouku)
+VID_20260214_113721.mp4 | 2026-12-11 | 2026-12/11-reel-jeden-den-na-kurzu.mp4 (západ slunce nad horami)
+VID_20260413_133712.mp4 | 2026-12-11 | 2026-12/11-reel-jeden-den-na-kurzu.mp4 (mandarinky)
+VID_20260418_132125.mp4 | 2026-12-11 | 2026-12/11-reel-jeden-den-na-kurzu.mp4 (husy)
+VID_20260228_141329.mp4 | 2026-12-11 | 2026-12/11-reel-jeden-den-na-kurzu.mp4 (lokomotiva)
+IMG_20260709_140322.jpg | 2026-12-13 | 2026-12/13-malovani-neni-o-talentu.jpg (narcisy v konvičce)
